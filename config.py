@@ -40,7 +40,7 @@ LLM_MODEL = os.environ.get("LLM_MODEL", "claude-haiku-4-5")
 # --- TTS (Cartesia) ---
 CARTESIA_API_KEY = _require("CARTESIA_API_KEY")
 CARTESIA_VOICE_ID = _require("CARTESIA_VOICE_ID")
-CARTESIA_MODEL = os.environ.get("CARTESIA_MODEL", "sonic-2")
+CARTESIA_MODEL = os.environ.get("CARTESIA_MODEL", "sonic-3.6")
 
 # --- Server ---
 HOST = os.environ.get("HOST", "0.0.0.0")
